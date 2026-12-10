@@ -6,7 +6,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="",         # apna MySQL password
+        password="",         # MySQL password
         database="scraper_db"  # database name
     )
 
